@@ -45,3 +45,6 @@ npx prettier --write .
 ## Catatan
 
 Daftar latihan akan bertambah. Setiap latihan baru ditambahkan sebagai baris di tabel "Daftar Latihan" beserta link ke `index.html`-nya.
+
+
+https://roadmap.sh/projects/single-page-cv
